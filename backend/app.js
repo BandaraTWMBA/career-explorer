@@ -6,7 +6,7 @@ const cors = require('cors');
 const bodyParser = require('body-parser');
 require('dotenv').config();
 
-const userRoutes = require('./Routes/UserRoutes');
+const userRoutes = require('./Route/UserRoutes');
 
 const app = express();
 
