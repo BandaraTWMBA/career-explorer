@@ -32,10 +32,10 @@ const Header = () => {
                         Explore Careers
                     </Link>
                     <Link
-                        to="/AddCareer"
+                        to="/AdminLogin"
                         className="text-gray-700 hover:text-black transition duration-300"
                     >
-                        Add Careers
+                        Admin
                     </Link>
                     <Link
                         to="/about"

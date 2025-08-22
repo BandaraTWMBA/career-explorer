@@ -30,7 +30,7 @@ const Login = () => {
       // localStorage.setItem("user", JSON.stringify(data.user));
 
       alert("Login successful!");
-      navigate('/CareerTest'); // Redirect to careers page
+      navigate('/career-test'); // Redirect to careers page
     } catch (err) {
       setError(err.message || 'Login failed. Please try again.');
     } finally {

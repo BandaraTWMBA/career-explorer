@@ -11,6 +11,8 @@ import CareerTest from './Pages/CareerTest.jsx'; // Assuming you have a CareerTe
 import Login from './Pages/Login.jsx'; // Assuming you have a Login component
 import Signup from './Pages/Signup.jsx';
 import AddCareer from './Pages/AddCareer.jsx';
+import AdminLogin from './Pages/AdminLogin.jsx';
+import ManageCareers from './Pages/ManageCareers.jsx';
 
 function App() {
   return (
@@ -26,6 +28,8 @@ function App() {
             <Route path="/login" element={<Login />} />
             <Route path='/signup' element={<Signup/>}/>
             <Route path="/AddCareer" element={<AddCareer />} />
+            <Route path ="/AdminLogin" element={<AdminLogin/>}/>
+            <Route path="/ManageCareers" element={<ManageCareers/>} />
             {/* <Route path="/career-test" element={<CareerTestPage />} />
             <Route path="/explore-careers" element={<ExploreCareersPage />} />
             <Route path="/about" element={<AbutPage />} />

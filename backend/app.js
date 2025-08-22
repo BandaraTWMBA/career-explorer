@@ -7,6 +7,7 @@ const bodyParser = require('body-parser');
 
 
 const userRoutes = require('./Route/UserRoutes');
+const careerRoutes = require('./Route/CareerRoutes');
 
 const app = express();
 
@@ -16,10 +17,14 @@ app.use(bodyParser.json());
 
 // Routes
 app.use('/api/users', userRoutes);
-
+app.use('/api/careers', careerRoutes);
 app.get("/", (req, res) => {
   res.send("Backend is running...");
 });
+
+
+
+
 
 // MongoDB Connection
 mongoose.connect(process.env.MONGO_URI || "mongodb+srv://admin:lasBDtEwXJWllcqM@cluster0.gbl5a2s.mongodb.net/")
